@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Privacy Policy"
-version: 0.3.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /privacy/
 lang: en
 dir: ltr
 ---
 # Privacy Policy
-
-**DRAFT — not yet reviewed by qualified counsel. Not for production use.**
 
 Drawbridge is designed so that we do not need your personal data. This policy explains what stays on your device, what leaves it, and when.
 
@@ -30,12 +28,13 @@ You can delete all of this at any time with Settings → Erase this device, or b
 ## 3. Data that leaves your device (only in online sessions you open)
 During an online session the App contacts only the hosts listed on the session screen, for the permissions you selected:
 - **Blockchain endpoints** (default public endpoints or your own) receive your IP address and the public addresses or transactions being queried or broadcast. Public blockchain data is, by design, visible to everyone.
-- **Price source** receives only the list of asset identifiers (for example "bitcoin"), never your addresses.
+- **Prices** are read directly from public exchange pools on the blockchains (for example Uniswap pools on Ethereum), through the blockchain endpoints listed for the session; Ethereum's endpoints are used for this even when Ethereum is not one of the session's networks. These requests contain only the public addresses of the pool and token contracts, which are the same for everyone, never your addresses.
+- **Exchange rates.** When your display currency is not the US dollar, Saudi riyal or UAE dirham, the App downloads the European Central Bank's daily euro reference rates from www.ecb.europa.eu. The request contains nothing about you; the ECB sees your IP address as part of the connection.
 These providers are independent third parties with their own privacy policies (see the Third-Party Provider Disclosure). Opening a block-explorer link opens Safari and shares the transaction ID with that site.
 
 ## 3a. Optional services (only where offered, and only when you use them)
 - **Swaps and bridges.** To build your transaction, the provider you choose (Jupiter or LI.FI) receives your IP address, your public wallet address and the trade details (assets, amount, slippage tolerance) during a session that includes the swap permission. Drawbridge does not receive this data. The provider's own privacy policy applies.
-- **Service settings.** When you check for service updates, the App downloads a signed settings file from Drawbridge. The request contains no address, identifier or device data. Our server sees your IP address as part of the connection. **Counsel decision required:** log retention period.
+- **Service settings.** When you check for service updates, the App downloads a signed settings file from Drawbridge. The request contains no address, identifier or device data. Our server sees your IP address as part of the connection. This version of the App has no service settings address built in and never makes this request.
 - **Drawbridge Pro.** Purchases are handled by Apple through In-App Purchase; Drawbridge never receives your Apple ID or payment details. The App checks your subscription on the device with Apple's signed receipts, and no Drawbridge server receives purchase events. Apple gives us sales and tax reports in App Store Connect that do not identify you. If we ever receive Apple's subscription notifications on a server, this policy will say so first.
 - **App Store region.** The App reads your App Store storefront country on the device to decide which optional services may be shown. It is not sent to us.
 
@@ -55,4 +54,4 @@ Data is protected with the Secure Enclave, the Keychain, authenticated encryptio
 The App is not directed to anyone under 18.
 
 ## 8. Changes and contact
-Material changes are versioned and presented for acceptance. Questions about this policy or your data: **drawbridge.wallet@outlook.com** (see also the Support and Complaints Policy). **Counsel decision required:** data controller identity, representative (EU/UK) and DPO requirements per launch market.
+Material changes are versioned and presented for acceptance. Questions about this policy or your data: **drawbridge.wallet@outlook.com** (see also the Support and Complaints Policy). Drawbridge is developed and published by Hassan Aljaroudi, who is responsible for the processing described in this policy.

@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Acceptable Use Policy"
-version: 0.1.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /acceptable-use/
 lang: en
 dir: ltr
 ---
 # Acceptable Use Policy
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 You must not use Drawbridge or any optional Drawbridge service to:
 - violate any law or regulation, including anti-money-laundering, counter-terrorist-financing, sanctions, tax, consumer-protection or securities laws;

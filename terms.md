@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Terms of Service"
-version: 0.2.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /terms/
 lang: en
 dir: ltr
 ---
 # Terms of Service
-
-**DRAFT — not yet reviewed by qualified counsel. Not for production use.**
 
 These Terms govern your use of the Drawbridge mobile application (the "App"). The App is provided by the operator identified in the App Store listing (the "Operator", "we", "us"). By tapping "Agree and continue" you accept these Terms, the Privacy Policy, the Self-Custody Disclosure and the Cryptocurrency Risk Disclosure.
 
@@ -43,7 +41,7 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 Nothing in the App, including on-device explanations, is financial, investment, legal or tax advice.
 
 ## 9. Disclaimers
-To the maximum extent permitted by law, the App is provided "as is" and "as available", without warranties of any kind. Pre-release builds distributed for testing are experimental and have not completed independent security audits.
+To the maximum extent permitted by law, the App is provided "as is" and "as available", without warranties of any kind. No independent security audit of the App has been published yet.
 
 ## 10. Limitation of liability
 To the maximum extent permitted by law, we are not liable for indirect or consequential losses, or for losses caused by: loss or disclosure of your recovery phrase, device compromise, your errors (including wrong addresses or networks), third-party networks or providers, market movements, or events beyond our reasonable control. Nothing in these Terms excludes liability that cannot be excluded under applicable law, including mandatory consumer protections.
@@ -55,7 +53,7 @@ We may update these Terms. Each document has a version; when a required document
 You may stop using the App at any time by erasing it. Because the App is self-custodial, your assets remain on the blockchain and accessible with your recovery phrase.
 
 ## 13. Governing law and disputes
-**Counsel decision required:** governing law, venue and any arbitration clause must be set by qualified counsel for each launch market. Mandatory consumer rights in your country of residence are not affected.
+These Terms do not choose a governing law or a court: the law and courts that apply are those that the rules of your country of residence designate. Mandatory consumer rights in your country of residence are not affected.
 
 ## 14. Contact
 Email **drawbridge.wallet@outlook.com**, or see the help page (https://mstcrypto01.github.io/drawbridge-legal/help/) and the Support and Complaints Policy. We will never ask for your recovery phrase.

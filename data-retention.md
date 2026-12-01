@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Data Retention Policy"
-version: 0.2.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /data-retention/
 lang: en
 dir: ltr
 ---
 # Data Retention Policy
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 ## On your device
 | Data | Retention |

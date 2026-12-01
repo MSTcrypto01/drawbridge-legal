@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Swap Terms"
-version: 0.2.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /swap-terms/
 lang: en
@@ -9,7 +9,7 @@ dir: ltr
 ---
 # Swap Terms
 
-**DRAFT — swaps and bridges are switched off in this build. They are offered only in App Store regions listed in a signed service configuration, after provider terms and a legal opinion for that region are in place.**
+**Swaps and bridges are not offered in this version of the App.** They will be offered only in App Store regions listed in a signed service configuration, after provider terms and a legal opinion for that region are in place.
 
 ## The service
 Swaps exchange one asset for another, and bridges move value between networks, through independent third-party providers: **Jupiter** (Solana) and **LI.FI** (Ethereum, Base, Arbitrum, OP Mainnet, Polygon and BNB Smart Chain). Drawbridge never takes custody of your assets. The provider builds a transaction; the App checks it against the quote you saw and you sign it from your own wallet.

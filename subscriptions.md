@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Subscription and Refund Policy"
-version: 0.3.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /subscriptions/
 lang: en
 dir: ltr
 ---
 # Subscription and Refund Policy
-
-**DRAFT — Drawbridge Pro is configured for testing and is not yet on sale.**
 
 ## Drawbridge Pro
 - **Price:** US$7.99 per month or US$59.99 per year (reference US prices). The App always shows the price the App Store sets for your region, including applicable taxes, before you buy.

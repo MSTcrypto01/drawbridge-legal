@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Staking Risk Disclosure"
-version: 0.1.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /staking-risk/
 lang: en
@@ -9,7 +9,7 @@ dir: ltr
 ---
 # Staking Risk Disclosure
 
-**DRAFT — staking is not offered in this build.**
+**Staking is not offered in this version of the App.**
 
 If staking is offered in the future through third-party validators or liquid-staking protocols:
 - **Rewards are not guaranteed** and vary with network conditions; displayed rates are estimates.

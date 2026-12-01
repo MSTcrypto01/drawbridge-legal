@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Recovery Policy"
-version: 0.1.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /recovery/
 lang: en
 dir: ltr
 ---
 # Recovery Policy
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 ## The only recovery method is your recovery phrase
 Drawbridge has no company backup, no social or identity-based recovery, and no administrative override. Support staff can never recover a wallet and will never ask for your phrase.

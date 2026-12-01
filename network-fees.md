@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Network Fee Disclosure"
-version: 0.1.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /network-fees/
 lang: en
 dir: ltr
 ---
 # Network Fee Disclosure
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 Every blockchain transaction pays a **network fee** to the validators or miners that process it. Drawbridge does not receive any part of network fees and charges **0%** for sending, receiving, or storing assets. The review screen always shows the complete fee breakdown, including a "Drawbridge fee: None" line, before you sign.
 

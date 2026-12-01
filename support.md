@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Support and Complaints Policy"
-version: 0.2.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /support/
 lang: en
 dir: ltr
 ---
 # Support and Complaints Policy
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 ## How to get help
 - In-app Help Center (Settings → Help Center; works offline), with an **Email support** button.

@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Self-Custody Disclosure"
-version: 0.1.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /self-custody/
 lang: en
 dir: ltr
 ---
 # Self-Custody Disclosure
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 Drawbridge is a self-custodial wallet. Please read this carefully: it changes who is responsible for your funds.
 

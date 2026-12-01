@@ -1,15 +1,13 @@
 ---
 layout: default
 title: "Cryptocurrency Risk Disclosure"
-version: 0.1.0-draft
+version: 1.0.0
 effective: 2026-12-01
 permalink: /risk/
 lang: en
 dir: ltr
 ---
 # Cryptocurrency Risk Disclosure
-
-**DRAFT — not yet reviewed by qualified counsel.**
 
 Crypto assets are high-risk. You could lose all the money you put into them. This is not financial advice.
 
@@ -25,7 +23,7 @@ Crypto assets are high-risk. You could lose all the money you put into them. Thi
 - **Test networks**: test coins have no value.
 
 ## Our software
-Drawbridge is pre-release software. It has not yet completed independent security audits. Use small amounts and test networks while testing.
+No independent security audit of Drawbridge has been published yet. The App is tested automatically on every change, but until an independent review is published, keep in it only amounts you can afford to lose, and use test networks to try it out.
 
 ## Only use money you can afford to lose
 Consider your circumstances and seek independent professional advice where appropriate.
